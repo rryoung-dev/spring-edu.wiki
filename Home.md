@@ -109,4 +109,6 @@ Request -> Controller -> Service -> Dao -> MyBatis(sqlSession) -> DB
 1. 에러 발생시 즉시 처리
 2. 한 군데 모아서 처리 
 * Spring에서는 Global Exception 처리 : Controller 앞부분에서 예외 처리 
+@ControllerAdvice
+@ExceptionHandling
 
