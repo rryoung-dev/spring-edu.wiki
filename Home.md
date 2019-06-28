@@ -72,18 +72,15 @@ MariaDB 설치
 db client tool - toad, orange 
 ***
 6월 27일 
-mariadb 설치
-db client 설치 - toad, datagrip(30일 freeware)
 
-https://mvnrepository.com/
-mariadb jdbc 설치
-MyBatis 
+* mariadb 설치
+* db client 설치 - toad, datagrip(30일 freeware)
 
-application.properties 설정 
-테라폼 
-44bits
-
-infrastructure as code
+* https://mvnrepository.com/
+* mariadb jdbc 설치
+* MyBatis 
+* application.properties 설정 
+* infrastructure as code
 
 
 
@@ -104,4 +101,12 @@ spring boot는 logback 사용
 ***
 6월28일 금요일
 에러처리 Exception Handling
+layered Architecture 
+* 요청순서 
+Request -> Controller -> Service -> Dao -> MyBatis(sqlSession) -> DB
+* 에러가 발생되면 에러객체가 생성되어 Client까지 전달됨 
+* 에러 처리 방법
+1. 에러 발생시 즉시 처리
+2. 한 군데 모아서 처리 
+* Spring에서는 Global Exception 처리 : Controller 앞부분에서 예외 처리 
 
